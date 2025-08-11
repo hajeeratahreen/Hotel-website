@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Menu</title>
+    <style>
+        body {
+            /* background-color:blanchedalmond; */
+            color: white;
+            margin:0;
+            padding:0
+        }
+
+        h2 {
+            text-align: center;
+            color:black
+            /* margin-top: 20px; */
+        }
+
+        .main {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            flex-wrap: wrap;
+            background-color:blanchedalmond;
+        
+        }
+
+        .menu-card {
+            background-image: url("menu.jpg");
+            background-size: cover;
+            background-position: center;
+            border-radius: 10px;
+            height: 100vh;
+            width: 55vh;
+            display: flex;
+             /* align-items: flex-end;  */
+            justify-content: space-between;
+             box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+            position: relative;
+            overflow: hidden; 
+        }
+
+        .menu-card h3 {
+            /* background: rgba(0, 0, 0, 0.6); */
+            padding: 10px;
+            margin: 0;
+            width: 100%;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <h2>MENU</h2>
+    <div class="main">
+        <div class="menu-card">
+            <h3>Breakfast</h3>
+        </div>
+        <div class="menu-card">
+            <h3>Lunch</h3>
+        </div>
+        <div class="menu-card">
+            <h3>Dinner</h3>
+        </div>
+    </div>
+</body>
+</html>

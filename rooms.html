@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body{
+            background-image: url("rooms2.webp");
+            background-size:cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            margin: 0;
+            height: 100vh
+        }
+        .room{
+            font-size:22px;
+            display:flex;
+            justify-content: center;
+            margin-top: 20px;
+            gap:150px
+            
+            
+        }
+        
+        a{
+            text-decoration: none;
+           
+            
+        }
+        button:hover{
+            width: 203px;
+            height:63px;
+            border-radius:8px;
+            color:white
+        }
+        button{
+            font-size: 18px;
+            font-weight: bold;
+            border: 1px solid black;
+            width: 200px;
+            height:60px;
+            padding:5px 0px;
+            background-color:lightgray;
+            color:black;
+            border-radius: 4px;
+        }
+        .main{
+            display:flex;
+            justify-content: center;
+            background-color: rgb(0,0,0,0.3);
+            color:white;
+            height:50px;
+        }
+        .foot{
+            display:flex;
+            justify-content: space-between;
+            /* background-color: rgb(0,0,0,0.3); */
+            margin-top: 28px;
+        }
+        a{
+            color:white;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 22px;
+        }
+        a:hover{
+            text-decoration: underline;
+        }        
+        .back{
+            margin-left: 35px;
+        }
+        .menu{
+            margin-right: 35px;
+        }
+    </style>
+</head>
+<body >
+    <div class="main">
+    <h2>AVAILABLE ROOMS:</h2>
+    </div>
+    <div class="room">
+        <a href="1bhk.html" target="myframe"><button>SINGLE BEDROOM</button></a> 
+        <a href="2bhk.html" target="myframe"><button>DOUBLE BEDROOM</button></a> 
+        <a href="3hk.html" target="myframe"><button>TRIPLE BEDROOM</button></a> 
+
+    </div>
+    <iframe name="myframe" width="70%" height="500px" style="border: none;margin: 35px 30px 20px 200px; border-radius: 2px;"></iframe>
+    <div class="foot">
+        <div class="back"><a href="index.html">BACK</a></div>
+        <div class="menu"><a href="menu.html">MENU</a></div>
+        
+    </div>
+    
+</body>
+</html>
